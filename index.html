@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F&amp;F PowerClean | Hochdruck-Flächenreinigung in Sindelfingen, Böblingen &amp; Umgebung</title>
+  <meta name="description" content="F&amp;F PowerClean – Ihr regionaler Fachbetrieb für Hochdruck-Flächenreinigung von Hof, Terrasse, Einfahrt und Gehwegen im Raum Sindelfingen &amp; Böblingen. Transparente m²-Preise ab 120 € und kostenlose Vor-Ort-Besichtigung." />
+  <meta property="og:title" content="F&amp;F PowerClean – Hof, Terrasse &amp; Einfahrt wieder richtig sauber." />
+  <meta property="og:description" content="Professionelle Hochdruck-Flächenreinigung gegen Moos, Algen und tiefsitzenden Schmutz im Raum Sindelfingen, Böblingen &amp; Umgebung." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/nachher.jpg" />
+  <meta name="theme-color" content="#0D1117" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D1117'/%3E%3Cpolygon points='32,8 56,32 32,56 8,32' fill='%2300A8FF' opacity='0.24'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='21' fill='%23FFFFFF'%3EF%26F%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-primary: #0D1117;
+      --bg-surface: #161B22;
+      --bg-surface-hover: #1C232D;
+      --accent: #00A8FF;
+      --accent-hover: #29B6FF;
+      --accent-soft: rgba(0, 168, 255, 0.12);
+      --accent-border: rgba(0, 168, 255, 0.35);
+      --text-primary: #FFFFFF;
+      --text-body: #C9D1D9;
+      --text-muted: #9BA5B4;
+      --text-subtle: #7D8590;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --whatsapp: #25D366;
+      --whatsapp-hover: #1EBE5D;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.35);
+      --max-width: 1140px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+      color: var(--text-body);
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-body);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--text-primary);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      color: var(--text-body);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .dot-bg {
+      background-image: radial-gradient(rgba(0, 168, 255, 0.14) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+
+    /* ================= HEADER ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(13, 17, 23, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 20px;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 0;
+      flex-shrink: 0;
+    }
+
+    .brand-logo svg {
+      height: 50px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text-body);
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      border-radius: 10px;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-menu {
+      display: none;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-strong);
+      padding: 18px 24px 24px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 12px 0;
+      color: var(--text-primary);
+      font-weight: 500;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-menu .mobile-cta {
+      margin-top: 16px;
+      display: grid;
+      gap: 10px;
+    }
+
+    /* ================= BUTTONS ================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 22px;
+      border-radius: var(--radius-sm);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #061018;
+      box-shadow: 0 6px 20px rgba(0, 168, 255, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 26px rgba(0, 168, 255, 0.35);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #052210;
+      box-shadow: 0 6px 18px rgba(37, 211, 102, 0.2);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--text-primary);
+    }
+
+    .btn-sm {
+      padding: 10px 16px;
+      font-size: 0.88rem;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      position: relative;
+      padding: 82px 0 76px;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 78% 22%, rgba(0, 168, 255, 0.14), transparent 46%),
+        radial-gradient(circle at 12% 85%, rgba(0, 168, 255, 0.08), transparent 42%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .hero-badge .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.2vw, 3.35rem);
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 .highlight {
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--text-body);
+      max-width: 580px;
+      margin-bottom: 30px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.92rem;
+      color: var(--text-body);
+      font-weight: 500;
+    }
+
+    .trust-item svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-photo-wrap {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: #0B0F14;
+    }
+
+    .hero-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-photo-badge {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      background: rgba(13, 17, 23, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--accent-border);
+      padding: 8px 14px;
+      border-radius: 10px;
+    }
+
+    .hero-photo-badge strong {
+      display: block;
+      color: var(--text-primary);
+      font-size: 0.9rem;
+    }
+
+    .hero-photo-badge span {
+      display: block;
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .hero-card-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .stat-pill {
+      background: var(--bg-primary);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 10px;
+      text-align: center;
+    }
+
+    .stat-pill strong {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--accent);
+      font-size: 1.12rem;
+      font-weight: 800;
+    }
+
+    .stat-pill span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-body);
+      margin-top: 2px;
+    }
+
+    /* ================= SECTIONS ================= */
+    section {
+      padding: 84px 0;
+    }
+
+    .section-alt {
+      background: rgba(22, 27, 34, 0.42);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 46px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      color: var(--accent);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      font-size: 1.02rem;
+      color: var(--text-body);
+    }
+
+    /* ================= 4 SERVICE BLOCKS (HIGH CONTRAST) ================= */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 32px 30px;
+      transition: border-color 0.22s ease, transform 0.22s ease, background-color 0.22s ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--accent-border);
+      background: var(--bg-surface-hover);
+      transform: translateY(-2px);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+    }
+
+    .service-card h3 {
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      color: #C9D1D9;
+      font-size: 0.98rem;
+      line-height: 1.65;
+    }
+
+    /* ================= BEFORE / AFTER SLIDER ================= */
+    .compare-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .compare-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-card);
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: pan-y;
+      cursor: ew-resize;
+      background: #0B0F14;
+    }
+
+    .compare-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .compare-before-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      clip-path: inset(0 50% 0 0);
+      will-change: clip-path;
+    }
+
+    .compare-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 3px;
+      background: var(--accent);
+      box-shadow: 0 0 16px rgba(0, 168, 255, 0.85);
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    .compare-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--bg-primary);
+      border: 2.5px solid var(--accent);
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6), 0 0 0 4px rgba(0, 168, 255, 0.18);
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .compare-label {
+      position: absolute;
+      top: 18px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      z-index: 3;
+      pointer-events: none;
+      backdrop-filter: blur(8px);
+    }
+
+    .compare-label.before {
+      left: 18px;
+      background: rgba(13, 17, 23, 0.84);
+      color: #E6EDF3;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .compare-label.after {
+      right: 18px;
+      background: rgba(0, 168, 255, 0.94);
+      color: #061018;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .compare-range-sr {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 6;
+      margin: 0;
+    }
+
+    .compare-caption-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 20px;
+      margin-top: 14px;
+      padding: 0 4px;
+    }
+
+    .compare-hint {
+      font-size: 0.88rem;
+      color: var(--text-body);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ai-micro-note {
+      font-size: 0.7rem;
+      color: var(--text-subtle);
+      opacity: 0.8;
+    }
+
+    /* ================= 3-STEP PROCESS ================= */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .step-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 30px 26px;
+    }
+
+    .step-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .step-card h3 {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+
+    .step-card p {
+      color: #C9D1D9;
+      font-size: 0.96rem;
+    }
+
+    /* ================= PRICING CALCULATOR ================= */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .calc-card, .price-summary-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .calc-group {
+      margin-bottom: 26px;
+    }
+
+    .calc-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .calc-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .calc-label {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .area-input-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 6px 12px;
+    }
+
+    .area-input-box input {
+      width: 68px;
+      background: transparent;
+      border: none;
+      color: var(--accent);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      text-align: right;
+      outline: none;
+    }
+
+    .area-input-box span {
+      color: var(--text-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    input[type="range"].brand-slider {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: #242C37;
+      outline: none;
+      -webkit-appearance: none;
+      appearance: none;
+      cursor: pointer;
+    }
+
+    input[type="range"].brand-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 3px solid var(--bg-primary);
+      box-shadow: 0 0 0 2px var(--accent);
+      cursor: pointer;
+    }
+
+    input[type="range"].brand-slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 3px solid var(--bg-primary);
+      box-shadow: 0 0 0 2px var(--accent);
+      cursor: pointer;
+    }
+
+    .slider-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    .option-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .pill-btn {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 13px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      color: var(--text-body);
+    }
+
+    .pill-btn strong {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--text-primary);
+      font-size: 0.92rem;
+      margin-bottom: 3px;
+    }
+
+    .pill-btn span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .pill-btn:hover {
+      border-color: var(--accent-border);
+    }
+
+    .pill-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+
+    .pill-btn.active strong {
+      color: var(--accent);
+    }
+
+    .pill-btn.active span {
+      color: #D8E2EC;
+    }
+
+    .price-summary-card {
+      border-color: var(--accent-border);
+      background: linear-gradient(180deg, rgba(0, 168, 255, 0.08) 0%, var(--bg-surface) 42%);
+    }
+
+    .price-tag-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    .price-big {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2.4rem, 4vw, 3.15rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.05;
+      margin-bottom: 8px;
+    }
+
+    .price-sub {
+      font-size: 0.92rem;
+      color: var(--text-body);
+      margin-bottom: 22px;
+    }
+
+    .price-breakdown {
+      list-style: none;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      margin-bottom: 22px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .price-breakdown li {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.92rem;
+      color: var(--text-body);
+    }
+
+    .price-breakdown li strong {
+      color: var(--text-primary);
+    }
+
+    .price-actions {
+      display: grid;
+      gap: 10px;
+    }
+
+    .price-footnote {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 14px;
+      line-height: 1.5;
+    }
+
+    .rates-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .rate-mini {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+
+    .rate-mini .rate-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      color: var(--text-primary);
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .rate-mini .rate-price {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      color: var(--accent);
+      font-size: 1.25rem;
+      margin-bottom: 4px;
+    }
+
+    .rate-mini p {
+      font-size: 0.84rem;
+      color: var(--text-body);
+    }
+
+    /* ================= CONTACT SECTION ================= */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-cards {
+      display: grid;
+      gap: 16px;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .contact-card:hover {
+      border-color: var(--accent-border);
+      transform: translateY(-1px);
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-icon.wa {
+      background: rgba(37, 211, 102, 0.14);
+      border-color: rgba(37, 211, 102, 0.4);
+      color: var(--whatsapp);
+    }
+
+    .contact-card small {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-card strong {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.05rem;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    .region-box {
+      margin-top: 16px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+    }
+
+    .region-box h4 {
+      font-size: 0.98rem;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .region-box p {
+      font-size: 0.92rem;
+      color: var(--text-body);
+    }
+
+    .form-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .form-card h3 {
+      font-size: 1.32rem;
+      margin-bottom: 6px;
+    }
+
+    .form-card > p {
+      font-size: 0.94rem;
+      color: var(--text-body);
+      margin-bottom: 24px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 7px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: var(--text-subtle);
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(0, 168, 255, 0.16);
+    }
+
+    .field textarea {
+      min-height: 104px;
+      resize: vertical;
+    }
+
+    .form-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+
+    .form-feedback {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      background: rgba(0, 168, 255, 0.12);
+      border: 1px solid var(--accent-border);
+      color: var(--text-primary);
+    }
+
+    .form-feedback.visible {
+      display: block;
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background: #090C10;
+      border-top: 1px solid var(--border);
+      padding: 46px 0 36px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .footer-meta {
+      display: grid;
+      gap: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: var(--text-body);
+    }
+
+    .footer-links button,
+    .footer-links a {
+      background: none;
+      border: none;
+      color: var(--text-body);
+      font: inherit;
+      cursor: pointer;
+      padding: 0;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links button:hover,
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .footer-copy {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .footer-brand svg {
+      height: 52px;
+      width: auto;
+    }
+
+    /* ================= MODAL ================= */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(5, 8, 12, 0.82);
+      backdrop-filter: blur(6px);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 640px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-body h4 {
+      font-size: 1rem;
+      color: var(--text-primary);
+      margin: 18px 0 6px;
+    }
+
+    .modal-body p {
+      font-size: 0.92rem;
+      color: var(--text-body);
+      margin-bottom: 10px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .pricing-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .steps-grid,
+      .rates-strip {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-links,
+      .header-actions {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+      }
+
+      .services-grid,
+      .option-pills,
+      .form-row,
+      .form-actions {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+
+      .hero {
+        padding: 52px 0 56px;
+      }
+
+      .calc-card,
+      .price-summary-card,
+      .form-card {
+        padding: 24px 20px;
+      }
+
+      .footer-inner {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="F&amp;F PowerClean Startseite">
+        <svg viewBox="0 0 264 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="F&amp;F PowerClean Logo">
+          <g><circle cx="132.0" cy="9.6" r="0.75" fill="#00A8FF" opacity="0.39"/><circle cx="114.4" cy="16.2" r="0.75" fill="#00A8FF" opacity="0.41"/><circle cx="123.2" cy="16.2" r="0.75" fill="#00A8FF" opacity="0.48"/><circle cx="132.0" cy="16.2" r="0.93" fill="#00A8FF" opacity="0.55"/><circle cx="140.8" cy="16.2" r="0.75" fill="#00A8FF" opacity="0.48"/><circle cx="149.6" cy="16.2" r="0.75" fill="#00A8FF" opacity="0.41"/><circle cx="96.8" cy="22.8" r="0.75" fill="#00A8FF" opacity="0.43"/><circle cx="105.6" cy="22.8" r="0.75" fill="#00A8FF" opacity="0.5"/><circle cx="114.4" cy="22.8" r="1.01" fill="#00A8FF" opacity="0.57"/><circle cx="123.2" cy="22.8" r="1.35" fill="#00A8FF" opacity="0.64"/><circle cx="132.0" cy="22.8" r="1.68" fill="#00A8FF" opacity="0.72"/><circle cx="140.8" cy="22.8" r="1.35" fill="#00A8FF" opacity="0.64"/><circle cx="149.6" cy="22.8" r="1.01" fill="#00A8FF" opacity="0.57"/><circle cx="158.4" cy="22.8" r="0.75" fill="#00A8FF" opacity="0.5"/><circle cx="167.2" cy="22.8" r="0.75" fill="#00A8FF" opacity="0.43"/><circle cx="70.4" cy="29.4" r="0.75" fill="#00A8FF" opacity="0.37"/><circle cx="79.2" cy="29.4" r="0.75" fill="#00A8FF" opacity="0.44"/><circle cx="88.0" cy="29.4" r="0.76" fill="#00A8FF" opacity="0.52"/><circle cx="96.8" cy="29.4" r="1.10" fill="#00A8FF" opacity="0.59"/><circle cx="105.6" cy="29.4" r="1.43" fill="#00A8FF" opacity="0.66"/><circle cx="114.4" cy="29.4" r="1.76" fill="#00A8FF" opacity="0.73"/><circle cx="123.2" cy="29.4" r="2.10" fill="#00A8FF" opacity="0.81"/><circle cx="132.0" cy="29.4" r="2.43" fill="#00A8FF" opacity="0.88"/><circle cx="140.8" cy="29.4" r="2.10" fill="#00A8FF" opacity="0.81"/><circle cx="149.6" cy="29.4" r="1.76" fill="#00A8FF" opacity="0.73"/><circle cx="158.4" cy="29.4" r="1.43" fill="#00A8FF" opacity="0.66"/><circle cx="167.2" cy="29.4" r="1.10" fill="#00A8FF" opacity="0.59"/><circle cx="176.0" cy="29.4" r="0.76" fill="#00A8FF" opacity="0.52"/><circle cx="184.8" cy="29.4" r="0.75" fill="#00A8FF" opacity="0.44"/><circle cx="193.6" cy="29.4" r="0.75" fill="#00A8FF" opacity="0.37"/><circle cx="52.8" cy="36.0" r="0.75" fill="#00A8FF" opacity="0.39"/><circle cx="61.6" cy="36.0" r="0.75" fill="#00A8FF" opacity="0.46"/><circle cx="70.4" cy="36.0" r="0.85" fill="#00A8FF" opacity="0.53"/><circle cx="79.2" cy="36.0" r="1.18" fill="#00A8FF" opacity="0.61"/><circle cx="88.0" cy="36.0" r="1.51" fill="#00A8FF" opacity="0.68"/><circle cx="96.8" cy="36.0" r="1.85" fill="#00A8FF" opacity="0.75"/><circle cx="105.6" cy="36.0" r="2.18" fill="#00A8FF" opacity="0.82"/><circle cx="114.4" cy="36.0" r="2.51" fill="#00A8FF" opacity="0.9"/><circle cx="123.2" cy="36.0" r="2.85" fill="#00A8FF" opacity="0.95"/><circle cx="132.0" cy="36.0" r="3.18" fill="#00A8FF" opacity="0.95"/><circle cx="140.8" cy="36.0" r="2.85" fill="#00A8FF" opacity="0.95"/><circle cx="149.6" cy="36.0" r="2.51" fill="#00A8FF" opacity="0.9"/><circle cx="158.4" cy="36.0" r="2.18" fill="#00A8FF" opacity="0.82"/><circle cx="167.2" cy="36.0" r="1.85" fill="#00A8FF" opacity="0.75"/><circle cx="176.0" cy="36.0" r="1.51" fill="#00A8FF" opacity="0.68"/><circle cx="184.8" cy="36.0" r="1.18" fill="#00A8FF" opacity="0.61"/><circle cx="193.6" cy="36.0" r="0.85" fill="#00A8FF" opacity="0.53"/><circle cx="202.4" cy="36.0" r="0.75" fill="#00A8FF" opacity="0.46"/><circle cx="211.2" cy="36.0" r="0.75" fill="#00A8FF" opacity="0.39"/><circle cx="70.4" cy="42.6" r="0.75" fill="#00A8FF" opacity="0.37"/><circle cx="79.2" cy="42.6" r="0.75" fill="#00A8FF" opacity="0.44"/><circle cx="88.0" cy="42.6" r="0.76" fill="#00A8FF" opacity="0.52"/><circle cx="96.8" cy="42.6" r="1.10" fill="#00A8FF" opacity="0.59"/><circle cx="105.6" cy="42.6" r="1.43" fill="#00A8FF" opacity="0.66"/><circle cx="114.4" cy="42.6" r="1.76" fill="#00A8FF" opacity="0.73"/><circle cx="123.2" cy="42.6" r="2.10" fill="#00A8FF" opacity="0.81"/><circle cx="132.0" cy="42.6" r="2.43" fill="#00A8FF" opacity="0.88"/><circle cx="140.8" cy="42.6" r="2.10" fill="#00A8FF" opacity="0.81"/><circle cx="149.6" cy="42.6" r="1.76" fill="#00A8FF" opacity="0.73"/><circle cx="158.4" cy="42.6" r="1.43" fill="#00A8FF" opacity="0.66"/><circle cx="167.2" cy="42.6" r="1.10" fill="#00A8FF" opacity="0.59"/><circle cx="176.0" cy="42.6" r="0.76" fill="#00A8FF" opacity="0.52"/><circle cx="184.8" cy="42.6" r="0.75" fill="#00A8FF" opacity="0.44"/><circle cx="193.6" cy="42.6" r="0.75" fill="#00A8FF" opacity="0.37"/><circle cx="96.8" cy="49.2" r="0.75" fill="#00A8FF" opacity="0.43"/><circle cx="105.6" cy="49.2" r="0.75" fill="#00A8FF" opacity="0.5"/><circle cx="114.4" cy="49.2" r="1.01" fill="#00A8FF" opacity="0.57"/><circle cx="123.2" cy="49.2" r="1.35" fill="#00A8FF" opacity="0.64"/><circle cx="132.0" cy="49.2" r="1.68" fill="#00A8FF" opacity="0.72"/><circle cx="140.8" cy="49.2" r="1.35" fill="#00A8FF" opacity="0.64"/><circle cx="149.6" cy="49.2" r="1.01" fill="#00A8FF" opacity="0.57"/><circle cx="158.4" cy="49.2" r="0.75" fill="#00A8FF" opacity="0.5"/><circle cx="167.2" cy="49.2" r="0.75" fill="#00A8FF" opacity="0.43"/><circle cx="114.4" cy="55.8" r="0.75" fill="#00A8FF" opacity="0.41"/><circle cx="123.2" cy="55.8" r="0.75" fill="#00A8FF" opacity="0.48"/><circle cx="132.0" cy="55.8" r="0.93" fill="#00A8FF" opacity="0.55"/><circle cx="140.8" cy="55.8" r="0.75" fill="#00A8FF" opacity="0.48"/><circle cx="149.6" cy="55.8" r="0.75" fill="#00A8FF" opacity="0.41"/><circle cx="132.0" cy="62.4" r="0.75" fill="#00A8FF" opacity="0.39"/></g>
+          <text x="132" y="45" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="27" letter-spacing="-0.03em">
+            <tspan fill="#FFFFFF">F&amp;F Power</tspan><tspan fill="#00A8FF">Clean</tspan>
+          </text>
+        </svg>
+      </a>
+
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-links">
+          <li><a href="#leistungen">Leistungen</a></li>
+          <li><a href="#ergebnis">Vorher &amp; Nachher</a></li>
+          <li><a href="#ablauf">Ablauf</a></li>
+          <li><a href="#preise">Preisrechner</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+4917624152047" class="btn btn-outline btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          0176 24152047
+        </a>
+        <a href="https://wa.me/4917624152047?text=Hallo%20F%26F%20PowerClean%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20kostenlose%20Vor-Ort-Besichtigung." target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          WhatsApp anfragen
+        </a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menü öffnen" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#ergebnis">Vorher &amp; Nachher</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#preise">Preisrechner</a>
+      <a href="#kontakt">Kontakt</a>
+      <div class="mobile-cta">
+        <a href="https://wa.me/4917624152047?text=Hallo%20F%26F%20PowerClean%2C%20ich%20m%C3%B6chte%20eine%20Fl%C3%A4chenreinigung%20anfragen." target="_blank" rel="noopener" class="btn btn-whatsapp">Per WhatsApp schreiben</a>
+        <a href="tel:+4917624152047" class="btn btn-outline">Anrufen: 0176 24152047</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <main id="top">
+    <section class="hero dot-bg">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="dot"></span>
+            Sindelfingen, Böblingen &amp; Umgebung
+          </div>
+          <h1>
+            Hof, Terrasse &amp; Einfahrt <span class="highlight">wieder richtig sauber.</span>
+          </h1>
+          <p class="hero-lead">
+            Vertrauen in Sauberkeit: Wir befreien Pflastersteine, Steinplatten und Außenflächen mit professioneller Hochdruck-Flächenreinigung gründlich von Moos, Algen und tiefsitzendem Schmutz – fair kalkuliert nach Quadratmetern und inklusive kostenloser Vor-Ort-Besichtigung.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="https://wa.me/4917624152047?text=Hallo%20F%26F%20PowerClean%2C%20ich%20h%C3%A4tte%20gerne%20ein%20Angebot%20f%C3%BCr%20eine%20Fl%C3%A4chenreinigung." target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.31-1.65a11.87 11.87 0 0 0 5.75 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44zm-8.46 18.33h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.28c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.9-9.9 9.9zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+              Direkt per WhatsApp anfragen
+            </a>
+            <a href="#preise" class="btn btn-primary">
+              Richtpreis berechnen
+            </a>
+          </div>
+
+          <div class="trust-strip">
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Kostenlose Vor-Ort-Besichtigung
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Transparente m²-Preise ab 120 €
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Verbindliches Festpreis-Angebot
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-photo-wrap">
+            <img src="assets/nachher.jpg" alt="Frisch gereinigte Pflaster-Einfahrt bei klarem Tageslicht" />
+            <div class="hero-photo-badge">
+              <strong>Gleichmäßig sauber bis in die Fuge</strong>
+              <span>Hochdruck-Flächenreinigung ohne Streifen</span>
+            </div>
+          </div>
+          <div class="hero-card-stats">
+            <div class="stat-pill">
+              <strong>ab 120 €</strong>
+              <span>Mindestpreis (10 m²)</span>
+            </div>
+            <div class="stat-pill">
+              <strong>0 €</strong>
+              <span>Vor-Ort-Besichtigung</span>
+            </div>
+            <div class="stat-pill">
+              <strong>Regional</strong>
+              <span>Kreis BB &amp; Umgebung</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LEISTUNGEN (4 BLÖCKE MIT HOHEM KONTRAST) ================= -->
+    <section id="leistungen">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Unsere Leistungen</span>
+          <h2>Kraftvolle Reinigung für Ihre Außenflächen</h2>
+          <p>
+            Mit professioneller Flächenreinigungs-Technik arbeiten wir gleichmäßig, gründlich und ohne unnötige Spritzschäden an Fassaden oder Beeten – für ein dauerhaft gepflegtes Gesamtbild.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5z"/><polyline points="9 21 9 12 15 12 15 21"/></svg>
+            </div>
+            <h3>Hof- &amp; Einfahrtsreinigung</h3>
+            <p>
+              Pflastersteine, Betonstein und Kopfsteinpflaster – gründlich befreit von tiefsitzendem Moos, Algen, Witterungsbelägen und Reifenspuren.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+            </div>
+            <h3>Terrassenreinigung</h3>
+            <p>
+              Steinplatten und Naturstein – flächenschonend und gleichmäßig sauber bei Tageslicht, damit Ihre Terrasse wieder einladend aussieht.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <h3>Gehwege &amp; Außenanlagen</h3>
+            <p>
+              Eingangsbereiche, Treppen und Mauerabdeckungen – gründlich von glattem Grünbelag befreit, sauber und wieder rutschsicher.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg>
+            </div>
+            <h3>Individuelle Beratung vor Ort</h3>
+            <p>
+              Ehrliche Einschätzung direkt vor Ort, auf Wunsch eine kleine Probefläche nach Absprache und ein klares, faires Festpreis-Angebot.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VORHER / NACHHER SLIDER ================= -->
+    <section id="ergebnis" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Sichtbarer Unterschied</span>
+          <h2>Vorher &amp; Nachher im direkten Vergleich</h2>
+          <p>
+            Ziehen Sie den Regler nach links oder rechts, um den Unterschied zwischen vermooster, verwitterter Pflasterfläche und professionell gereinigtem Stein zu sehen.
+          </p>
+        </div>
+
+        <div class="compare-wrap">
+          <div class="compare-stage" id="compareStage">
+            <img src="assets/nachher.jpg" alt="Gereinigte Pflaster-Einfahrt nach der Hochdruck-Flächenreinigung" class="compare-img" />
+
+            <div class="compare-before-layer" id="compareBeforeLayer">
+              <img src="assets/vorher.jpg" alt="Verschmutzte Pflaster-Einfahrt mit Moos und Unkraut vor der Reinigung" class="compare-img" />
+            </div>
+
+            <span class="compare-label before">Vorher</span>
+            <span class="compare-label after">Nachher</span>
+
+            <div class="compare-divider" id="compareDivider"></div>
+            <div class="compare-handle" id="compareHandle" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 3 12 9 18"/><polyline points="15 6 21 12 15 18"/></svg>
+            </div>
+
+            <input
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              id="compareRange"
+              class="compare-range-sr"
+              aria-label="Vorher-Nachher-Vergleich verschieben"
+            />
+          </div>
+
+          <div class="compare-caption-row">
+            <span class="compare-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00A8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="7 8 3 12 7 16"/><polyline points="17 8 21 12 17 16"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+              Regler ziehen oder tippen zum Vergleichen
+            </span>
+            <span class="ai-micro-note">* Beispielhafte Visualisierung (KI-generiert)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABLAUF (3 SCHRITTE) ================= -->
+    <section id="ablauf">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Unkompliziert &amp; verlässlich</span>
+          <h2>In 3 klaren Schritten zur sauberen Fläche</h2>
+          <p>
+            Kein komplizierter Papierkram – wir schauen uns Ihre Fläche persönlich an und nennen Ihnen vorab einen klaren Preis.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Unverbindlich melden</h3>
+            <p>
+              Schreiben Sie uns per WhatsApp (gerne direkt mit 1–2 Fotos der Fläche), rufen Sie an oder nutzen Sie das Anfrageformular.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Kostenlose Vor-Ort-Besichtigung</h3>
+            <p>
+              Wir begutachten die Fläche persönlich vor Ort und erstellen Ihnen ein transparentes, verbindliches Festpreis-Angebot.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Gründliche Reinigung</h3>
+            <p>
+              Zum vereinbarten Termin führen wir die professionelle Hochdruck-Flächenreinigung zuverlässig und sauber durch.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PREISE & RICHTPREISRECHNER ================= -->
+    <section id="preise" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Transparente m²-Preise</span>
+          <h2>Richtpreis direkt online berechnen</h2>
+          <p>
+            Verschaffen Sie sich sofort eine ehrliche Orientierung. Unser Mindestpreis für 10 m² bei Mindestaufwand beträgt 120 € – für größere Flächen oder Sonderwünsche erstellen wir nach kostenloser Besichtigung Ihr individuelles Festpreis-Angebot.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="calc-card">
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <label for="areaInput" class="calc-label">1. Geschätzte Fläche in m²</label>
+                <div class="area-input-box">
+                  <input type="number" id="areaInput" min="10" max="500" step="1" value="10" aria-label="Fläche in Quadratmetern" />
+                  <span>m²</span>
+                </div>
+              </div>
+              <input type="range" id="areaSlider" class="brand-slider" min="10" max="200" step="1" value="10" aria-label="Fläche in m² per Regler wählen" />
+              <div class="slider-ticks">
+                <span>10 m² (Mindestfläche)</span>
+                <span>50 m²</span>
+                <span>100 m²</span>
+                <span>150 m²</span>
+                <span>200+ m²</span>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <span class="calc-label">2. Verschmutzungsgrad / Aufwand</span>
+              </div>
+              <div class="option-pills" id="levelOptions" role="radiogroup" aria-label="Verschmutzungsgrad">
+                <button type="button" class="pill-btn active" data-rate="12" data-label="Leicht (Mindestaufwand)">
+                  <strong>Leicht</strong>
+                  <span>12 € / m² · Mindestaufwand</span>
+                </button>
+                <button type="button" class="pill-btn" data-rate="15" data-label="Mittel (Moos &amp; Grünbelag)">
+                  <strong>Mittel</strong>
+                  <span>15 € / m² · Moos &amp; Algen</span>
+                </button>
+                <button type="button" class="pill-btn" data-rate="18" data-label="Stark (tiefsitzender Schmutz)">
+                  <strong>Stark</strong>
+                  <span>18 € / m² · Tiefsitzend</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <span class="calc-label">3. Art der Fläche</span>
+              </div>
+              <div class="option-pills" id="surfaceOptions" role="radiogroup" aria-label="Art der Fläche">
+                <button type="button" class="pill-btn active" data-surface="Hof / Einfahrt">
+                  <strong>Hof / Einfahrt</strong>
+                  <span>Pflaster &amp; Betonstein</span>
+                </button>
+                <button type="button" class="pill-btn" data-surface="Terrasse">
+                  <strong>Terrasse</strong>
+                  <span>Steinplatten &amp; Naturstein</span>
+                </button>
+                <button type="button" class="pill-btn" data-surface="Gehweg / Treppen">
+                  <strong>Gehweg / Treppen</strong>
+                  <span>Eingang &amp; Außenanlage</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-summary-card">
+            <div class="price-tag-label">Unverbindlicher Richtpreis</div>
+            <div class="price-big" id="calcResult">120 €</div>
+            <p class="price-sub" id="calcSubline">Mindestpreis für 10 m² bei Mindestaufwand</p>
+
+            <ul class="price-breakdown">
+              <li><span>Fläche</span><strong id="sumArea">10 m²</strong></li>
+              <li><span>Aufwand</span><strong id="sumLevel">Leicht (12 € / m²)</strong></li>
+              <li><span>Flächenart</span><strong id="sumSurface">Hof / Einfahrt</strong></li>
+              <li><span>Vor-Ort-Besichtigung</span><strong style="color:#00A8FF">Kostenlos</strong></li>
+            </ul>
+
+            <div class="price-actions">
+              <button type="button" id="transferToFormBtn" class="btn btn-primary">
+                Daten ins Anfrageformular übernehmen
+              </button>
+              <a href="#" id="calcWhatsappBtn" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                Richtpreis per WhatsApp anfragen
+              </a>
+            </div>
+
+            <p class="price-footnote">
+              Mindestauftragswert: 120 € (10 m² bei Mindestaufwand). Endpreis verbindlich nach kostenloser Vor-Ort-Besichtigung. Gemäß § 19 UStG (Kleinunternehmerregelung) wird keine Umsatzsteuer ausgewiesen.
+            </p>
+          </div>
+        </div>
+
+        <div class="rates-strip">
+          <div class="rate-mini">
+            <div class="rate-title">Leichter Aufwand (Mindestaufwand)</div>
+            <div class="rate-price">12 € / m²</div>
+            <p>Oberflächlicher Schmutz &amp; leichter Belag. Mindestpreis für 10 m²: <strong>120 €</strong>.</p>
+          </div>
+          <div class="rate-mini">
+            <div class="rate-title">Mittlerer Aufwand</div>
+            <div class="rate-price">15 € / m²</div>
+            <p>Deutlicher Grünbelag, Moos in den Fugen &amp; normale Verwitterung. 10 m²: <strong>150 €</strong>.</p>
+          </div>
+          <div class="rate-mini">
+            <div class="rate-title">Starker Aufwand</div>
+            <div class="rate-price">18 € / m²</div>
+            <p>Starker Moos- &amp; Algenbewuchs, hartnäckige Flechten &amp; tiefsitzender Schmutz. 10 m²: <strong>180 €</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KONTAKT ================= -->
+    <section id="kontakt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Kontakt &amp; Anfrage</span>
+          <h2>Kostenlose Vor-Ort-Besichtigung vereinbaren</h2>
+          <p>
+            Am schnellsten geht es per WhatsApp – schicken Sie uns einfach kurz Ort, ungefähre Quadratmeterzahl und gerne 1–2 Fotos Ihrer Fläche.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <div class="contact-cards">
+              <a href="https://wa.me/4917624152047?text=Hallo%20F%26F%20PowerClean%2C%20ich%20m%C3%B6chte%20eine%20kostenlose%20Vor-Ort-Besichtigung%20anfragen." target="_blank" rel="noopener" class="contact-card">
+                <div class="contact-icon wa" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.31-1.65a11.87 11.87 0 0 0 5.75 1.47h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.44zm-8.46 18.33h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.28c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.9-9.9 9.9zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+                </div>
+                <div>
+                  <small>WhatsApp (Schnellste Antwort)</small>
+                  <strong>0176 24152047</strong>
+                </div>
+              </a>
+
+              <a href="tel:+4917624152047" class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <small>Telefon</small>
+                  <strong>0176 24152047</strong>
+                </div>
+              </a>
+
+              <a href="mailto:powerclean.kontakt@gmail.com?subject=Anfrage%20Hochdruck-Fl%C3%A4chenreinigung" class="contact-card">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <small>E-Mail</small>
+                  <strong>powerclean.kontakt@gmail.com</strong>
+                </div>
+              </a>
+            </div>
+
+            <div class="region-box">
+              <h4>Einsatzgebiet</h4>
+              <p>
+                Wir sind im Raum <strong>Sindelfingen, Böblingen &amp; näherer Umgebung</strong> für Sie im Einsatz – persönlich, pünktlich und ohne lange Anfahrtswege.
+              </p>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3>Unverbindliche Anfrage senden</h3>
+            <p>Füllen Sie die Felder kurz aus und senden Sie Ihre Anfrage direkt per WhatsApp oder E-Mail ab.</p>
+
+            <form id="inquiryForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="fName">Ihr Name *</label>
+                  <input type="text" id="fName" name="name" placeholder="Max Mustermann" required />
+                </div>
+                <div class="field">
+                  <label for="fCity">Ort / Stadtteil *</label>
+                  <input type="text" id="fCity" name="city" placeholder="z. B. Sindelfingen / Böblingen" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="fPhone">Telefon oder E-Mail *</label>
+                  <input type="text" id="fPhone" name="contact" placeholder="Rückrufnummer oder E-Mail" required />
+                </div>
+                <div class="field">
+                  <label for="fArea">Geschätzte Fläche (ca. m²)</label>
+                  <input type="text" id="fArea" name="area" placeholder="z. B. 35 m²" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="fService">Gewünschte Fläche</label>
+                <select id="fService" name="service">
+                  <option value="Hof / Einfahrt">Hof / Einfahrt</option>
+                  <option value="Terrasse">Terrasse</option>
+                  <option value="Gehweg / Treppen">Gehweg / Treppen</option>
+                  <option value="Mehrere Flächen / Individuelles Angebot">Mehrere Flächen / Individuelles Angebot</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="fMessage">Nachricht / Besonderheiten</label>
+                <textarea id="fMessage" name="message" placeholder="z. B. starker Moosbefall in den Fugen, Wunschtermin für die kostenlose Vor-Ort-Besichtigung …"></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" id="sendWhatsappBtn" class="btn btn-whatsapp">
+                  Per WhatsApp senden
+                </button>
+                <button type="submit" id="sendEmailBtn" class="btn btn-primary">
+                  Per E-Mail senden
+                </button>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status"></div>
+              <p class="form-note">
+                Mit dem Absenden öffnen Sie direkt WhatsApp bzw. Ihr E-Mail-Programm mit Ihren vorausgefüllten Angaben. Es werden keine Daten auf externen Servern gespeichert.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <div class="footer-links">
+          <a href="tel:+4917624152047">0176 24152047</a>
+          <a href="mailto:powerclean.kontakt@gmail.com">powerclean.kontakt@gmail.com</a>
+          <button type="button" data-modal="impressumModal">Impressum</button>
+          <button type="button" data-modal="datenschutzModal">Datenschutz</button>
+        </div>
+        <div class="footer-copy">
+          &copy; <span id="yearSpan"></span> F&amp;F PowerClean · Hochdruck-Flächenreinigung · Sindelfingen, Böblingen &amp; Umgebung
+        </div>
+      </div>
+
+      <a href="#top" class="footer-brand" aria-label="Zurück nach oben – F&amp;F PowerClean">
+        <svg viewBox="0 0 264 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="F&amp;F PowerClean Logo">
+          <g><circle cx="132.0" cy="9.6" r="0.75" fill="#00A8FF" opacity="0.39"/><circle cx="114.4" cy="16.2" r="0.75" fill="#00A8FF" opacity="0.41"/><circle cx="123.2" cy="16.2" r="0.75" fill="#00A8FF" opacity="0.48"/><circle cx="132.0" cy="16.2" r="0.93" fill="#00A8FF" opacity="0.55"/><circle cx="140.8" cy="16.2" r="0.75" fill="#00A8FF" opacity="0.48"/><circle cx="149.6" cy="16.2" r="0.75" fill="#00A8FF" opacity="0.41"/><circle cx="96.8" cy="22.8" r="0.75" fill="#00A8FF" opacity="0.43"/><circle cx="105.6" cy="22.8" r="0.75" fill="#00A8FF" opacity="0.5"/><circle cx="114.4" cy="22.8" r="1.01" fill="#00A8FF" opacity="0.57"/><circle cx="123.2" cy="22.8" r="1.35" fill="#00A8FF" opacity="0.64"/><circle cx="132.0" cy="22.8" r="1.68" fill="#00A8FF" opacity="0.72"/><circle cx="140.8" cy="22.8" r="1.35" fill="#00A8FF" opacity="0.64"/><circle cx="149.6" cy="22.8" r="1.01" fill="#00A8FF" opacity="0.57"/><circle cx="158.4" cy="22.8" r="0.75" fill="#00A8FF" opacity="0.5"/><circle cx="167.2" cy="22.8" r="0.75" fill="#00A8FF" opacity="0.43"/><circle cx="70.4" cy="29.4" r="0.75" fill="#00A8FF" opacity="0.37"/><circle cx="79.2" cy="29.4" r="0.75" fill="#00A8FF" opacity="0.44"/><circle cx="88.0" cy="29.4" r="0.76" fill="#00A8FF" opacity="0.52"/><circle cx="96.8" cy="29.4" r="1.10" fill="#00A8FF" opacity="0.59"/><circle cx="105.6" cy="29.4" r="1.43" fill="#00A8FF" opacity="0.66"/><circle cx="114.4" cy="29.4" r="1.76" fill="#00A8FF" opacity="0.73"/><circle cx="123.2" cy="29.4" r="2.10" fill="#00A8FF" opacity="0.81"/><circle cx="132.0" cy="29.4" r="2.43" fill="#00A8FF" opacity="0.88"/><circle cx="140.8" cy="29.4" r="2.10" fill="#00A8FF" opacity="0.81"/><circle cx="149.6" cy="29.4" r="1.76" fill="#00A8FF" opacity="0.73"/><circle cx="158.4" cy="29.4" r="1.43" fill="#00A8FF" opacity="0.66"/><circle cx="167.2" cy="29.4" r="1.10" fill="#00A8FF" opacity="0.59"/><circle cx="176.0" cy="29.4" r="0.76" fill="#00A8FF" opacity="0.52"/><circle cx="184.8" cy="29.4" r="0.75" fill="#00A8FF" opacity="0.44"/><circle cx="193.6" cy="29.4" r="0.75" fill="#00A8FF" opacity="0.37"/><circle cx="52.8" cy="36.0" r="0.75" fill="#00A8FF" opacity="0.39"/><circle cx="61.6" cy="36.0" r="0.75" fill="#00A8FF" opacity="0.46"/><circle cx="70.4" cy="36.0" r="0.85" fill="#00A8FF" opacity="0.53"/><circle cx="79.2" cy="36.0" r="1.18" fill="#00A8FF" opacity="0.61"/><circle cx="88.0" cy="36.0" r="1.51" fill="#00A8FF" opacity="0.68"/><circle cx="96.8" cy="36.0" r="1.85" fill="#00A8FF" opacity="0.75"/><circle cx="105.6" cy="36.0" r="2.18" fill="#00A8FF" opacity="0.82"/><circle cx="114.4" cy="36.0" r="2.51" fill="#00A8FF" opacity="0.9"/><circle cx="123.2" cy="36.0" r="2.85" fill="#00A8FF" opacity="0.95"/><circle cx="132.0" cy="36.0" r="3.18" fill="#00A8FF" opacity="0.95"/><circle cx="140.8" cy="36.0" r="2.85" fill="#00A8FF" opacity="0.95"/><circle cx="149.6" cy="36.0" r="2.51" fill="#00A8FF" opacity="0.9"/><circle cx="158.4" cy="36.0" r="2.18" fill="#00A8FF" opacity="0.82"/><circle cx="167.2" cy="36.0" r="1.85" fill="#00A8FF" opacity="0.75"/><circle cx="176.0" cy="36.0" r="1.51" fill="#00A8FF" opacity="0.68"/><circle cx="184.8" cy="36.0" r="1.18" fill="#00A8FF" opacity="0.61"/><circle cx="193.6" cy="36.0" r="0.85" fill="#00A8FF" opacity="0.53"/><circle cx="202.4" cy="36.0" r="0.75" fill="#00A8FF" opacity="0.46"/><circle cx="211.2" cy="36.0" r="0.75" fill="#00A8FF" opacity="0.39"/><circle cx="70.4" cy="42.6" r="0.75" fill="#00A8FF" opacity="0.37"/><circle cx="79.2" cy="42.6" r="0.75" fill="#00A8FF" opacity="0.44"/><circle cx="88.0" cy="42.6" r="0.76" fill="#00A8FF" opacity="0.52"/><circle cx="96.8" cy="42.6" r="1.10" fill="#00A8FF" opacity="0.59"/><circle cx="105.6" cy="42.6" r="1.43" fill="#00A8FF" opacity="0.66"/><circle cx="114.4" cy="42.6" r="1.76" fill="#00A8FF" opacity="0.73"/><circle cx="123.2" cy="42.6" r="2.10" fill="#00A8FF" opacity="0.81"/><circle cx="132.0" cy="42.6" r="2.43" fill="#00A8FF" opacity="0.88"/><circle cx="140.8" cy="42.6" r="2.10" fill="#00A8FF" opacity="0.81"/><circle cx="149.6" cy="42.6" r="1.76" fill="#00A8FF" opacity="0.73"/><circle cx="158.4" cy="42.6" r="1.43" fill="#00A8FF" opacity="0.66"/><circle cx="167.2" cy="42.6" r="1.10" fill="#00A8FF" opacity="0.59"/><circle cx="176.0" cy="42.6" r="0.76" fill="#00A8FF" opacity="0.52"/><circle cx="184.8" cy="42.6" r="0.75" fill="#00A8FF" opacity="0.44"/><circle cx="193.6" cy="42.6" r="0.75" fill="#00A8FF" opacity="0.37"/><circle cx="96.8" cy="49.2" r="0.75" fill="#00A8FF" opacity="0.43"/><circle cx="105.6" cy="49.2" r="0.75" fill="#00A8FF" opacity="0.5"/><circle cx="114.4" cy="49.2" r="1.01" fill="#00A8FF" opacity="0.57"/><circle cx="123.2" cy="49.2" r="1.35" fill="#00A8FF" opacity="0.64"/><circle cx="132.0" cy="49.2" r="1.68" fill="#00A8FF" opacity="0.72"/><circle cx="140.8" cy="49.2" r="1.35" fill="#00A8FF" opacity="0.64"/><circle cx="149.6" cy="49.2" r="1.01" fill="#00A8FF" opacity="0.57"/><circle cx="158.4" cy="49.2" r="0.75" fill="#00A8FF" opacity="0.5"/><circle cx="167.2" cy="49.2" r="0.75" fill="#00A8FF" opacity="0.43"/><circle cx="114.4" cy="55.8" r="0.75" fill="#00A8FF" opacity="0.41"/><circle cx="123.2" cy="55.8" r="0.75" fill="#00A8FF" opacity="0.48"/><circle cx="132.0" cy="55.8" r="0.93" fill="#00A8FF" opacity="0.55"/><circle cx="140.8" cy="55.8" r="0.75" fill="#00A8FF" opacity="0.48"/><circle cx="149.6" cy="55.8" r="0.75" fill="#00A8FF" opacity="0.41"/><circle cx="132.0" cy="62.4" r="0.75" fill="#00A8FF" opacity="0.39"/></g>
+          <text x="132" y="45" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="27" letter-spacing="-0.03em">
+            <tspan fill="#FFFFFF">F&amp;F Power</tspan><tspan fill="#00A8FF">Clean</tspan>
+          </text>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS: IMPRESSUM & DATENSCHUTZ ================= -->
+  <div class="modal-backdrop" id="impressumModal" role="dialog" aria-modal="true" aria-labelledby="impTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="impTitle">Impressum</h3>
+        <button type="button" class="modal-close" data-close aria-label="Schließen">&times;</button>
+      </div>
+      <div class="modal-body">
+        <h4>Angaben gemäß § 5 DDG</h4>
+        <p>
+          <strong>F&amp;F PowerClean</strong><br />
+          Inhaber: [Vor- und Nachname eintragen]<br />
+          [Straße und Hausnummer eintragen]<br />
+          [PLZ] Sindelfingen / Böblingen
+        </p>
+        <h4>Kontakt</h4>
+        <p>
+          Telefon / WhatsApp: 0176 24152047<br />
+          E-Mail: powerclean.kontakt@gmail.com
+        </p>
+        <h4>Umsatzsteuer-Hinweis</h4>
+        <p>
+          Gemäß § 19 UStG (Kleinunternehmerregelung) wird keine Umsatzsteuer berechnet und ausgewiesen.
+        </p>
+        <h4>Verbraucherstreitbeilegung</h4>
+        <p>
+          Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="datenschutzModal" role="dialog" aria-modal="true" aria-labelledby="dsTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="dsTitle">Datenschutzerklärung</h3>
+        <button type="button" class="modal-close" data-close aria-label="Schließen">&times;</button>
+      </div>
+      <div class="modal-body">
+        <h4>1. Verantwortlicher</h4>
+        <p>
+          F&amp;F PowerClean · E-Mail: powerclean.kontakt@gmail.com · Telefon: 0176 24152047
+        </p>
+        <h4>2. Hosting (GitHub Pages)</h4>
+        <p>
+          Diese Website wird als statische Website über GitHub Pages bereitgestellt. Beim Aufruf der Seite werden durch den Hosting-Anbieter technisch notwendige Server-Logdaten (z. B. IP-Adresse, Zeitpunkt des Abrufs, Browsertyp) verarbeitet.
+        </p>
+        <h4>3. Kontaktaufnahme per Telefon, E-Mail &amp; WhatsApp</h4>
+        <p>
+          Das Anfrageformular auf dieser Seite speichert keine Daten auf einem Server, sondern öffnet auf Ihren Wunsch Ihr eigenes E-Mail-Programm oder WhatsApp. Wenn Sie uns kontaktieren, verarbeiten wir Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO).
+        </p>
+        <h4>4. Ihre Rechte</h4>
+        <p>
+          Sie haben jederzeit das Recht auf Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung Ihrer gespeicherten personenbezogenen Daten. Wenden Sie sich hierzu an powerclean.kontakt@gmail.com.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const WA_NUMBER = '4917624152047';
+      const CONTACT_EMAIL = 'powerclean.kontakt@gmail.com';
+      const MIN_PRICE = 120;
+      const MIN_AREA = 10;
+
+      document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+      // Mobile navigation
+      const mobileToggle = document.getElementById('mobileToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileToggle.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        mobileToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+      mobileMenu.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Before / After Slider
+      const compareRange = document.getElementById('compareRange');
+      const compareBeforeLayer = document.getElementById('compareBeforeLayer');
+      const compareDivider = document.getElementById('compareDivider');
+      const compareHandle = document.getElementById('compareHandle');
+
+      function updateCompare(val) {
+        const pct = Math.max(0, Math.min(100, Number(val)));
+        const rightInset = 100 - pct;
+        compareBeforeLayer.style.clipPath = `inset(0 ${rightInset}% 0 0)`;
+        compareDivider.style.left = `${pct}%`;
+        compareHandle.style.left = `${pct}%`;
+      }
+
+      compareRange.addEventListener('input', (e) => updateCompare(e.target.value));
+      updateCompare(50);
+
+      // Pricing Calculator
+      const areaSlider = document.getElementById('areaSlider');
+      const areaInput = document.getElementById('areaInput');
+      const levelBtns = document.querySelectorAll('#levelOptions .pill-btn');
+      const surfaceBtns = document.querySelectorAll('#surfaceOptions .pill-btn');
+
+      const calcResult = document.getElementById('calcResult');
+      const calcSubline = document.getElementById('calcSubline');
+      const sumArea = document.getElementById('sumArea');
+      const sumLevel = document.getElementById('sumLevel');
+      const sumSurface = document.getElementById('sumSurface');
+      const calcWhatsappBtn = document.getElementById('calcWhatsappBtn');
+      const transferToFormBtn = document.getElementById('transferToFormBtn');
+
+      const state = {
+        area: 10,
+        rate: 12,
+        levelLabel: 'Leicht (Mindestaufwand)',
+        surface: 'Hof / Einfahrt'
+      };
+
+      function formatEuro(amount) {
+        return new Intl.NumberFormat('de-DE').format(amount) + ' €';
+      }
+
+      function updateCalculator() {
+        const effectiveArea = Math.max(MIN_AREA, state.area);
+        const computed = Math.max(MIN_PRICE, Math.round(effectiveArea * state.rate));
+
+        calcResult.textContent = formatEuro(computed);
+
+        if (state.area <= MIN_AREA && state.rate === 12) {
+          calcSubline.textContent = 'Mindestpreis für 10 m² bei Mindestaufwand';
+        } else {
+          calcSubline.textContent = `Richtwert bei ${effectiveArea} m² (${state.rate} € / m²)`;
+        }
+
+        sumArea.textContent = `${effectiveArea} m²`;
+        sumLevel.textContent = `${state.levelLabel.split(' ')[0]} (${state.rate} € / m²)`;
+        sumSurface.textContent = state.surface;
+
+        const waMsg = `Hallo F&F PowerClean, ich interessiere mich für eine Reinigung:
+` +
+          `- Fläche: ca. ${effectiveArea} m²
+` +
+          `- Art: ${state.surface}
+` +
+          `- Aufwand: ${state.levelLabel}
+` +
+          `- Richtpreis laut Rechner: ${formatEuro(computed)}
+` +
+          `Ich freue mich auf eine kostenlose Vor-Ort-Besichtigung!`;
+        calcWhatsappBtn.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(waMsg)}`;
+      }
+
+      areaSlider.addEventListener('input', () => {
+        state.area = Number(areaSlider.value);
+        areaInput.value = state.area;
+        updateCalculator();
+      });
+
+      areaInput.addEventListener('input', () => {
+        let v = parseInt(areaInput.value, 10);
+        if (isNaN(v)) return;
+        v = Math.max(MIN_AREA, Math.min(500, v));
+        state.area = v;
+        areaSlider.value = Math.min(200, Math.max(MIN_AREA, v));
+        updateCalculator();
+      });
+
+      areaInput.addEventListener('blur', () => {
+        let v = parseInt(areaInput.value, 10);
+        if (isNaN(v) || v < MIN_AREA) v = MIN_AREA;
+        if (v > 500) v = 500;
+        state.area = v;
+        areaInput.value = v;
+        areaSlider.value = Math.min(200, v);
+        updateCalculator();
+      });
+
+      levelBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          levelBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          state.rate = Number(btn.dataset.rate);
+          state.levelLabel = btn.dataset.label;
+          updateCalculator();
+        });
+      });
+
+      surfaceBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          surfaceBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          state.surface = btn.dataset.surface;
+          updateCalculator();
+        });
+      });
+
+      transferToFormBtn.addEventListener('click', () => {
+        const effectiveArea = Math.max(MIN_AREA, state.area);
+        const computed = Math.max(MIN_PRICE, Math.round(effectiveArea * state.rate));
+        document.getElementById('fArea').value = `${effectiveArea} m²`;
+        const select = document.getElementById('fService');
+        for (const opt of select.options) {
+          if (opt.value === state.surface) {
+            select.value = state.surface;
+            break;
+          }
+        }
+        document.getElementById('fMessage').value =
+          `Richtpreis-Rechner: ca. ${effectiveArea} m² (${state.surface}), Aufwand: ${state.levelLabel}, Richtpreis ca. ${formatEuro(computed)}. Bitte um Termin für eine kostenlose Vor-Ort-Besichtigung.`;
+        document.getElementById('kontakt').scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('fName').focus({ preventScroll: true });
+      });
+
+      updateCalculator();
+
+      // Contact Form (WhatsApp & Mailto)
+      const inquiryForm = document.getElementById('inquiryForm');
+      const sendWhatsappBtn = document.getElementById('sendWhatsappBtn');
+      const formFeedback = document.getElementById('formFeedback');
+
+      function collectFormData() {
+        const name = document.getElementById('fName').value.trim();
+        const city = document.getElementById('fCity').value.trim();
+        const contact = document.getElementById('fPhone').value.trim();
+        const area = document.getElementById('fArea').value.trim() || 'noch offen';
+        const service = document.getElementById('fService').value;
+        const message = document.getElementById('fMessage').value.trim();
+
+        if (!name || !city || !contact) {
+          formFeedback.textContent = 'Bitte füllen Sie mindestens Name, Ort und Telefon/E-Mail aus.';
+          formFeedback.classList.add('visible');
+          return null;
+        }
+        formFeedback.classList.remove('visible');
+        return { name, city, contact, area, service, message };
+      }
+
+      sendWhatsappBtn.addEventListener('click', () => {
+        const data = collectFormData();
+        if (!data) return;
+        const text =
+          `Hallo F&F PowerClean, hier ist eine neue Anfrage über die Website:
+` +
+          `Name: ${data.name}
+` +
+          `Ort: ${data.city}
+` +
+          `Kontakt: ${data.contact}
+` +
+          `Fläche: ${data.service} (${data.area})
+` +
+          (data.message ? `Nachricht: ${data.message}` : '');
+        window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+        formFeedback.textContent = 'WhatsApp wurde mit Ihren Angaben geöffnet.';
+        formFeedback.classList.add('visible');
+      });
+
+      inquiryForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const data = collectFormData();
+        if (!data) return;
+        const subject = `Anfrage Flächenreinigung – ${data.city} (${data.name})`;
+        const body =
+          `Hallo F&F PowerClean,
+
+` +
+          `ich möchte eine unverbindliche Anfrage stellen:
+
+` +
+          `Name: ${data.name}
+` +
+          `Ort: ${data.city}
+` +
+          `Telefon / E-Mail: ${data.contact}
+` +
+          `Flächenart: ${data.service}
+` +
+          `Geschätzte Fläche: ${data.area}
+` +
+          (data.message ? `
+Nachricht:
+${data.message}
+` : '') +
+          `
+Viele Grüße
+${data.name}`;
+        window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        formFeedback.textContent = 'Ihr E-Mail-Programm wurde mit den vorausgefüllten Angaben geöffnet.';
+        formFeedback.classList.add('visible');
+      });
+
+      // Modals
+      document.querySelectorAll('[data-modal]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const modal = document.getElementById(btn.dataset.modal);
+          if (modal) modal.classList.add('open');
+        });
+      });
+
+      document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
+        backdrop.addEventListener('click', (e) => {
+          if (e.target === backdrop || e.target.hasAttribute('data-close')) {
+            backdrop.classList.remove('open');
+          }
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document.querySelectorAll('.modal-backdrop.open').forEach((m) => m.classList.remove('open'));
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
