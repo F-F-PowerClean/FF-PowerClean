@@ -1111,6 +1111,24 @@
       display: block;
     }
 
+    .form-feedback.success {
+      background: rgba(37, 211, 102, 0.14);
+      border-color: rgba(37, 211, 102, 0.45);
+      color: #E6EDF3;
+    }
+
+    .form-feedback.error {
+      background: rgba(248, 81, 73, 0.14);
+      border-color: rgba(248, 81, 73, 0.45);
+      color: #FFDCD7;
+    }
+
+    .btn:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+      transform: none;
+    }
+
     /* ================= FOOTER ================= */
     .site-footer {
       background: #090C10;
@@ -1726,7 +1744,10 @@
             <h3>Unverbindliche Anfrage senden</h3>
             <p>Füllen Sie die Felder kurz aus und senden Sie Ihre Anfrage direkt per WhatsApp oder E-Mail ab.</p>
 
-            <form id="inquiryForm" novalidate>
+            <form id="inquiryForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+              <input type="hidden" name="access_key" value="27538e5f-6bc8-42cb-9a49-e6c87618bc56" />
+              <input type="hidden" name="from_name" value="F&amp;F PowerClean Website" />
+              <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
               <div class="form-row">
                 <div class="field">
                   <label for="fName">Ihr Name *</label>
@@ -1775,7 +1796,7 @@
 
               <div class="form-feedback" id="formFeedback" role="status"></div>
               <p class="form-note">
-                Mit dem Absenden öffnen Sie direkt WhatsApp bzw. Ihr E-Mail-Programm mit Ihren vorausgefüllten Angaben. Es werden keine Daten auf externen Servern gespeichert.
+                Per E-Mail wird Ihre Anfrage direkt im Hintergrund an uns übermittelt – ganz ohne E-Mail-Programm. Per WhatsApp öffnet sich Ihr Chat mit vorausgefülltem Text.
               </p>
             </form>
           </div>
@@ -1857,9 +1878,9 @@
         <p>
           Diese Website wird als statische Website über GitHub Pages bereitgestellt. Beim Aufruf der Seite werden durch den Hosting-Anbieter technisch notwendige Server-Logdaten (z. B. IP-Adresse, Zeitpunkt des Abrufs, Browsertyp) verarbeitet.
         </p>
-        <h4>3. Kontaktaufnahme per Telefon, E-Mail &amp; WhatsApp</h4>
+        <h4>3. Kontaktaufnahme per Formular, Telefon, E-Mail &amp; WhatsApp</h4>
         <p>
-          Das Anfrageformular auf dieser Seite speichert keine Daten auf einem Server, sondern öffnet auf Ihren Wunsch Ihr eigenes E-Mail-Programm oder WhatsApp. Wenn Sie uns kontaktieren, verarbeiten wir Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO).
+          Wenn Sie uns über das Kontaktformular per E-Mail anfragen, werden Ihre Eingaben über den Dienst <strong>Web3Forms</strong> verschlüsselt an unser E-Mail-Postfach weitergeleitet und dort nicht dauerhaft gespeichert. Bei Nutzung des WhatsApp-Buttons wird eine Nachricht in Ihrer WhatsApp-App vorbereitet. Ihre Angaben verarbeiten wir ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO).
         </p>
         <h4>4. Ihre Rechte</h4>
         <p>
@@ -2027,10 +2048,19 @@
 
       updateCalculator();
 
-      // Contact Form (WhatsApp & Mailto)
+      // Contact Form (WhatsApp & Web3Forms Background Email)
+      const WEB3FORMS_KEY = '27538e5f-6bc8-42cb-9a49-e6c87618bc56';
       const inquiryForm = document.getElementById('inquiryForm');
       const sendWhatsappBtn = document.getElementById('sendWhatsappBtn');
+      const sendEmailBtn = document.getElementById('sendEmailBtn');
       const formFeedback = document.getElementById('formFeedback');
+
+      function showFeedback(text, type) {
+        formFeedback.textContent = text;
+        formFeedback.classList.remove('success', 'error');
+        if (type) formFeedback.classList.add(type);
+        formFeedback.classList.add('visible');
+      }
 
       function collectFormData() {
         const name = document.getElementById('fName').value.trim();
@@ -2041,11 +2071,10 @@
         const message = document.getElementById('fMessage').value.trim();
 
         if (!name || !city || !contact) {
-          formFeedback.textContent = 'Bitte füllen Sie mindestens Name, Ort und Telefon/E-Mail aus.';
-          formFeedback.classList.add('visible');
+          showFeedback('Bitte füllen Sie mindestens Name, Ort und Telefon/E-Mail aus.', 'error');
           return null;
         }
-        formFeedback.classList.remove('visible');
+        formFeedback.classList.remove('visible', 'success', 'error');
         return { name, city, contact, area, service, message };
       }
 
@@ -2065,42 +2094,61 @@
 ` +
           (data.message ? `Nachricht: ${data.message}` : '');
         window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-        formFeedback.textContent = 'WhatsApp wurde mit Ihren Angaben geöffnet.';
-        formFeedback.classList.add('visible');
+        showFeedback('WhatsApp wurde mit Ihren Angaben geöffnet.', 'success');
       });
 
-      inquiryForm.addEventListener('submit', (e) => {
+      inquiryForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         const data = collectFormData();
         if (!data) return;
-        const subject = `Anfrage Flächenreinigung – ${data.city} (${data.name})`;
-        const body =
-          `Hallo F&F PowerClean,
 
-` +
-          `ich möchte eine unverbindliche Anfrage stellen:
+        const botField = inquiryForm.querySelector('input[name="botcheck"]');
+        if (botField && botField.checked) return;
 
-` +
-          `Name: ${data.name}
-` +
-          `Ort: ${data.city}
-` +
-          `Telefon / E-Mail: ${data.contact}
-` +
-          `Flächenart: ${data.service}
-` +
-          `Geschätzte Fläche: ${data.area}
-` +
-          (data.message ? `
-Nachricht:
-${data.message}
-` : '') +
-          `
-Viele Grüße
-${data.name}`;
-        window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-        formFeedback.textContent = 'Ihr E-Mail-Programm wurde mit den vorausgefüllten Angaben geöffnet.';
-        formFeedback.classList.add('visible');
+        const payload = {
+          access_key: WEB3FORMS_KEY,
+          from_name: 'F&F PowerClean Website',
+          subject: `Anfrage Flächenreinigung – ${data.city} (${data.name})`,
+          Name: data.name,
+          Ort: data.city,
+          Kontakt: data.contact,
+          Flaechenart: data.service,
+          Geschaetzte_Flaeche: data.area,
+          Nachricht: data.message || 'Keine zusätzliche Nachricht angegeben'
+        };
+
+        if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.contact)) {
+          payload.email = data.contact;
+          payload.replyto = data.contact;
+        }
+
+        const originalLabel = sendEmailBtn.textContent;
+        sendEmailBtn.disabled = true;
+        sendEmailBtn.textContent = 'Wird gesendet …';
+
+        try {
+          const response = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify(payload)
+          });
+          const result = await response.json();
+
+          if (response.ok && result.success) {
+            showFeedback('Vielen Dank! Ihre Anfrage wurde erfolgreich an F&F PowerClean gesendet. Wir melden uns schnellstmöglich bei Ihnen.', 'success');
+            inquiryForm.reset();
+          } else {
+            showFeedback('Das Senden hat leider nicht geklappt. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt per WhatsApp an 0176 24152047.', 'error');
+          }
+        } catch (err) {
+          showFeedback('Verbindungsfehler beim Senden. Bitte versuchen Sie es erneut oder schreiben Sie uns per WhatsApp an 0176 24152047.', 'error');
+        } finally {
+          sendEmailBtn.disabled = false;
+          sendEmailBtn.textContent = originalLabel;
+        }
       });
 
       // Modals
